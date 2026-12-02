@@ -10,6 +10,7 @@
     "url": "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v$version/SPlayer-Next-$version-x64-portable.zip"
   },
   "license": "AGPL-3.0",
+  "pre_install": ["Get-ChildItem \"$dir\" -Filter \"SPlayer-Next.exe\" -Recurse | Select-Object -First 1 | Rename-Item -NewName \"splayer.exe\""],
   "checkver": {
     "github": "https://github.com/SPlayer-Dev/SPlayer-Next"
   }
