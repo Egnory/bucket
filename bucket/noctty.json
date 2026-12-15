@@ -1,12 +1,12 @@
 {
-    "version": "1.4.101",
+    "version": "1.4.102",
     "description": "Ghostty's terminal core in a native Windows app. Tabs, splits, session restore.",
     "homepage": "https://github.com/amanthanvi/noctty",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/amanthanvi/noctty/releases/download/v1.4.101/noctty-1.4.101-windows-x64-portable.zip",
-            "hash": "f26119809c74de989fed9d7b1db69596bc3bcd905b2f48e67930663deac865f3",
+            "url": "https://github.com/amanthanvi/noctty/releases/download/v1.4.102/noctty-1.4.102-windows-x64-portable.zip",
+            "hash": "032ed470ea6291ba8eadf87a1c27e856c111f62e4dddd0f1c850cef814532945",
             "extract_dir": "noctty"
         }
     },
