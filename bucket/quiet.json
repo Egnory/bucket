@@ -17,7 +17,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/s1dashu/quiet-md/releases/download/v$version/quiet-md-windows-x64-portable.zip"
+        "url": "https://github.com/s1dashu/quiet-md/releases/download/v$version/quiet-md-$version-windows-x64-portable.zip"
       }
     }
   }
