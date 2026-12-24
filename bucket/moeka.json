@@ -1,16 +1,16 @@
 {
-    "version": "0.1.42",
+    "version": "0.1.43",
     "description": "A local-first Markdown editor built with Rust and GPUI.",
     "homepage": "https://github.com/MoekaProject/moeka",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MoekaProject/moeka/releases/download/v0.1.42/Moeka-windows-x86_64.zip",
-            "hash": "a276fda333d9a32990c73f3966e2c82f991f480f1ffea66d3486e6d21fa8dee1"
+            "url": "https://github.com/MoekaProject/moeka/releases/download/v0.1.43/Moeka-windows-x86_64.zip",
+            "hash": "f0e438a1cd21639af68a87699df09e8def2a049e03446610a65d06e232eeeb93"
         },
         "arm64": {
-            "url": "https://github.com/MoekaProject/moeka/releases/download/v0.1.42/Moeka-windows-arm64.zip",
-            "hash": "24664863a99973f71902cf7dc3795d80c12dc719eba758808ffb96a772de4a46"
+            "url": "https://github.com/MoekaProject/moeka/releases/download/v0.1.43/Moeka-windows-arm64.zip",
+            "hash": "a343618296e9074ced3fa09bd9bdc68179d8d6e3090537247da1a6ed46bb2915"
         }
     },
     "bin": "Moeka.exe",
