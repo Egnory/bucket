@@ -1,12 +1,12 @@
 {
-    "version": "0.1.33",
+    "version": "0.2.1",
     "description": "Native database management tool built with Rust and GPUI",
     "homepage": "https://github.com/yisier/rustgrid",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yisier/rustgrid/releases/download/v0.1.33/RustGrid-0.1.33-windows-x64.zip",
-            "hash": "f74dafa8404856f9db72a6389ca18b53451bebaf3fcdfbd0a94edf8428603b9b"
+            "url": "https://github.com/yisier/rustgrid/releases/download/v0.2.1/RustGrid-0.2.1-windows-x64.zip",
+            "hash": "1bcd204c93e0fddf9ee804596cb543d80c308c86bae41e85f76dfc1b4558b834"
         }
     },
     "shortcuts": [
