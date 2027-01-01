@@ -1,12 +1,12 @@
 {
-    "version": "6.6.3",
+    "version": "6.6.4",
     "description": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
     "homepage": "https://github.com/qiin2333/moonlight-qt",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qiin2333/moonlight-qt/releases/download/v6.6.3/Moonlight-VPlus-Portable-x64-6.6.3.zip",
-            "hash": "001fe834c5a4f73284912399812647c5e730726e6fb0d6a72f5d50e9152f8220"
+            "url": "https://github.com/qiin2333/moonlight-qt/releases/download/v6.6.4/Moonlight-VPlus-Portable-x64-6.6.4.zip",
+            "hash": "d761a729ba7ab7c5bfc33f88243b17f80b08b0b722af6d9ffd012efb3d0c3309"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir$($cfg = '/Moonlight Game Streaming Project')\")) { $null = New-Item -ItemType Directory \"$dir$cfg\" }",
